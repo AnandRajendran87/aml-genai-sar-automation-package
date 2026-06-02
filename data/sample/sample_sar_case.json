@@ -1,0 +1,12 @@
+{
+  "case_id": "CASE-1002",
+  "customer_id": "CUST-2049",
+  "activity_period": "January 2026",
+  "reason_codes": [
+    "Potential structuring pattern",
+    "High-risk counterparty",
+    "Behavior deviates from peer group"
+  ],
+  "transaction_summary": "Multiple transactions near reporting thresholds were observed within a short period, followed by transfers to higher-risk counterparties.",
+  "investigator_notes": "Activity is inconsistent with historical customer behavior and requires escalation."
+}
